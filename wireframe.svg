@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2500" viewBox="0 0 1200 2500">
+<rect x="0" y="0" width="1200" height="2500" rx="0" fill="#f2f2f2" stroke="none" />
+<g id="cabecalho">
+<rect x="0" y="0" width="1200" height="74" rx="0" fill="#e0e0e0" stroke="none" />
+<text x="62" y="46" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#333333">TN</text>
+<text x="115" y="46" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#333333">TechNova Solutions</text>
+<text x="660" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#333333">Início</text>
+<text x="758" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#333333">Sobre nós</text>
+<text x="856" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#333333">Serviços</text>
+<text x="954" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#333333">Blog</text>
+<text x="1052" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#333333">Contato</text>
+</g>
+<g id="hero">
+<rect x="0" y="74" width="1200" height="346" rx="0" fill="#e0e0e0" stroke="none" />
+<rect x="62.0" y="121.02000000000001" width="296.09999999999997" height="18.06" rx="2" fill="#b4b4b4" /><rect x="62.0" y="171.02" width="394.79999999999995" height="18.06" rx="2" fill="#b4b4b4" /><rect x="65" y="226" width="430" height="6" rx="3" fill="#aaaaaa" stroke="none" />
+<rect x="65" y="241" width="430" height="6" rx="3" fill="#aaaaaa" stroke="none" />
+<rect x="65" y="256" width="292.40000000000003" height="6" rx="3" fill="#aaaaaa" stroke="none" />
+<rect x="65" y="294" width="268" height="48" rx="8" fill="#bcbcbc" stroke="#888888" />
+<rect x="82.0" y="312.58" width="194.57999999999998" height="7.74" rx="2" fill="#b4b4b4" /><rect x="630" y="104" width="508" height="260" rx="12" fill="#bcbcbc" stroke="none" />
+<rect x="644" y="118" width="480" height="197" rx="8" fill="#d1d1d1" stroke="none" />
+<rect x="650.0" y="330.89" width="169.67" height="8.17" rx="2" fill="#b4b4b4" /><line x1="650" y1="124" x2="1118" y2="309" stroke="#999999" stroke-width="1" /><line x1="1118" y1="124" x2="650" y2="309" stroke="#999999" stroke-width="1" /><circle cx="850" cy="391" r="5" fill="#999999" /><circle cx="870" cy="391" r="5" fill="#999999" /><circle cx="890" cy="391" r="5" fill="#999999" /></g>
+<g id="sobre">
+<rect x="0" y="420" width="1200" height="565" rx="0" fill="#ffffff" stroke="none" />
+<text x="62" y="465" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#333333">Sobre nós</text>
+<rect x="62" y="490" width="800" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="62" y="505" width="800" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="62" y="520" width="544.0" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="62" y="557" width="344" height="100" rx="10" fill="#f2f2f2" stroke="#cccccc" />
+<rect x="62" y="557" width="344" height="4" rx="0" fill="#888888" stroke="none" />
+<text x="79" y="590" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#333333">Missão</text>
+<rect x="79" y="610" width="298" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="79" y="625" width="202.64000000000001" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="427" y="557" width="344" height="100" rx="10" fill="#f2f2f2" stroke="#cccccc" />
+<rect x="427" y="557" width="344" height="4" rx="0" fill="#888888" stroke="none" />
+<text x="444" y="590" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#333333">Visão</text>
+<rect x="444" y="610" width="298" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="444" y="625" width="202.64000000000001" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="792" y="557" width="344" height="100" rx="10" fill="#f2f2f2" stroke="#cccccc" />
+<rect x="792" y="557" width="344" height="4" rx="0" fill="#888888" stroke="none" />
+<text x="809" y="590" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#333333">Valores</text>
+<rect x="809" y="610" width="298" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="809" y="625" width="202.64000000000001" height="6" rx="3" fill="#cccccc" stroke="none" />
+<text x="62" y="704" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#333333">Nossa equipe</text>
+<rect x="62" y="724" width="344" height="230" rx="12" fill="#ffffff" stroke="#cccccc" />
+<circle cx="234" cy="786" r="45" fill="#d9d9d9" />
+<rect x="87.0" y="838.82" width="113.74" height="9.459999999999999" rx="2" fill="#b4b4b4" /><rect x="87.0" y="870.27" width="151.81" height="7.31" rx="2" fill="#b4b4b4" /><rect x="87" y="907" width="290" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="87" y="922" width="197.20000000000002" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="427" y="724" width="344" height="230" rx="12" fill="#ffffff" stroke="#cccccc" />
+<circle cx="599" cy="786" r="45" fill="#d9d9d9" />
+<rect x="452.0" y="838.82" width="155.1" height="9.459999999999999" rx="2" fill="#b4b4b4" /><rect x="452.0" y="870.27" width="183.76999999999998" height="7.31" rx="2" fill="#b4b4b4" /><rect x="452" y="907" width="290" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="452" y="922" width="197.20000000000002" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="792" y="724" width="344" height="230" rx="12" fill="#ffffff" stroke="#cccccc" />
+<circle cx="964" cy="786" r="45" fill="#d9d9d9" />
+<rect x="817.0" y="838.82" width="144.76" height="9.459999999999999" rx="2" fill="#b4b4b4" /><rect x="817.0" y="870.27" width="111.86" height="7.31" rx="2" fill="#b4b4b4" /><rect x="817" y="907" width="290" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="817" y="922" width="197.20000000000002" height="6" rx="3" fill="#cccccc" stroke="none" />
+</g>
+<g id="servicos">
+<text x="62" y="1032" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#333333">Nossos serviços</text>
+<rect x="62" y="1055" width="344" height="132" rx="12" fill="#ffffff" stroke="#cccccc" />
+<rect x="80" y="1070" width="36" height="36" rx="7" fill="#d9d9d9" stroke="none" />
+<rect x="89.0" y="1082.96" width="7.52" height="6.88" rx="2" fill="#b4b4b4" /><rect x="80.0" y="1116.2" width="178.6" height="8.6" rx="2" fill="#b4b4b4" /><rect x="80" y="1146" width="300" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="80" y="1161" width="204.00000000000003" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="427" y="1055" width="344" height="132" rx="12" fill="#ffffff" stroke="#cccccc" />
+<rect x="445" y="1070" width="36" height="36" rx="7" fill="#d9d9d9" stroke="none" />
+<rect x="454.0" y="1082.96" width="15.04" height="6.88" rx="2" fill="#b4b4b4" /><rect x="445.0" y="1116.2" width="216.2" height="8.6" rx="2" fill="#b4b4b4" /><rect x="445" y="1146" width="300" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="445" y="1161" width="204.00000000000003" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="792" y="1055" width="344" height="132" rx="12" fill="#ffffff" stroke="#cccccc" />
+<rect x="810" y="1070" width="36" height="36" rx="7" fill="#d9d9d9" stroke="none" />
+<rect x="819.0" y="1082.96" width="7.52" height="6.88" rx="2" fill="#b4b4b4" /><rect x="810.0" y="1116.2" width="131.6" height="8.6" rx="2" fill="#b4b4b4" /><rect x="810" y="1146" width="300" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="810" y="1161" width="204.00000000000003" height="6" rx="3" fill="#cccccc" stroke="none" />
+<text x="62" y="1230" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#333333">Planos de assinatura</text>
+<rect x="62" y="1250" width="170" height="35" rx="0" fill="#bcbcbc" stroke="#cccccc" />
+<rect x="232" y="1250" width="240" height="35" rx="0" fill="#bcbcbc" stroke="#cccccc" />
+<rect x="472" y="1250" width="200" height="35" rx="0" fill="#bcbcbc" stroke="#cccccc" />
+<rect x="672" y="1250" width="230" height="35" rx="0" fill="#bcbcbc" stroke="#cccccc" />
+<rect x="902" y="1250" width="240" height="35" rx="0" fill="#bcbcbc" stroke="#cccccc" />
+<rect x="62" y="1285" width="170" height="70" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="232" y="1285" width="240" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="472" y="1285" width="200" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="672" y="1285" width="230" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="902" y="1285" width="240" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="232" y="1320" width="240" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="472" y="1320" width="200" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="672" y="1320" width="230" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="902" y="1320" width="240" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="62" y="1355" width="170" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="232" y="1355" width="240" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="472" y="1355" width="200" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="672" y="1355" width="230" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="902" y="1355" width="240" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="62" y="1390" width="170" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="232" y="1390" width="240" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="472" y="1390" width="200" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="672" y="1390" width="230" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="902" y="1390" width="240" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="62" y="1425" width="170" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="232" y="1425" width="240" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="472" y="1425" width="200" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="672" y="1425" width="230" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="902" y="1425" width="240" height="35" rx="0" fill="#ffffff" stroke="#cccccc" />
+<rect x="62" y="1460" width="410" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="472" y="1460" width="200" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="672" y="1460" width="230" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="902" y="1460" width="240" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+<rect x="62" y="1495" width="1080" height="35" rx="0" fill="#d9d9d9" stroke="#cccccc" />
+</g>
+<g id="blog">
+<rect x="0" y="1550" width="1200" height="408" rx="0" fill="#ffffff" stroke="none" />
+<text x="62" y="1595" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#333333">Blog e notícias</text>
+<rect x="62" y="1615" width="370" height="38" rx="6" fill="#ffffff" stroke="#cccccc" />
+<text x="78" y="1640" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#333333">Pesquisar artigos...</text>
+<rect x="465.0" y="1627.58" width="290" height="7.74" rx="2" fill="#b4b4b4" /><rect x="62" y="1670" width="344" height="250" rx="12" fill="#ffffff" stroke="#cccccc" />
+<rect x="76" y="1684" width="316" height="116" rx="7" fill="#f2f2f2" stroke="#cccccc" />
+<rect x="86" y="1694" width="100" height="26" rx="6" fill="#bcbcbc" stroke="none" />
+<rect x="95.0" y="1703.03" width="30.549999999999997" height="5.59" rx="2" fill="#b4b4b4" /><rect x="77.0" y="1813.34" width="78.96" height="6.02" rx="2" fill="#b4b4b4" /><rect x="77.0" y="1835.51" width="187.53" height="9.03" rx="2" fill="#b4b4b4" /><rect x="77" y="1868" width="300" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="77" y="1883" width="204.00000000000003" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="77.0" y="1897.65" width="133.95" height="6.45" rx="2" fill="#b4b4b4" /><rect x="427" y="1670" width="344" height="250" rx="12" fill="#ffffff" stroke="#cccccc" />
+<rect x="441" y="1684" width="316" height="116" rx="7" fill="#f2f2f2" stroke="#cccccc" />
+<rect x="451" y="1694" width="100" height="26" rx="6" fill="#bcbcbc" stroke="none" />
+<rect x="460.0" y="1703.03" width="12.219999999999999" height="5.59" rx="2" fill="#b4b4b4" /><rect x="442.0" y="1813.34" width="78.96" height="6.02" rx="2" fill="#b4b4b4" /><rect x="442.0" y="1835.51" width="148.04999999999998" height="9.03" rx="2" fill="#b4b4b4" /><rect x="442" y="1868" width="300" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="442" y="1883" width="204.00000000000003" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="442.0" y="1897.65" width="133.95" height="6.45" rx="2" fill="#b4b4b4" /><rect x="792" y="1670" width="344" height="250" rx="12" fill="#ffffff" stroke="#cccccc" />
+<rect x="806" y="1684" width="316" height="116" rx="7" fill="#f2f2f2" stroke="#cccccc" />
+<rect x="816" y="1694" width="100" height="26" rx="6" fill="#bcbcbc" stroke="none" />
+<rect x="825.0" y="1703.03" width="54.989999999999995" height="5.59" rx="2" fill="#b4b4b4" /><rect x="807.0" y="1813.34" width="78.96" height="6.02" rx="2" fill="#b4b4b4" /><rect x="807.0" y="1835.51" width="167.79" height="9.03" rx="2" fill="#b4b4b4" /><rect x="807" y="1868" width="300" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="807" y="1883" width="204.00000000000003" height="6" rx="3" fill="#cccccc" stroke="none" />
+<rect x="807.0" y="1897.65" width="133.95" height="6.45" rx="2" fill="#b4b4b4" /></g>
+<g id="contato">
+<text x="62" y="2005" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#333333">Entre em contato</text>
+<rect x="62" y="2025" width="580" height="340" rx="12" fill="#ffffff" stroke="#cccccc" />
+<text x="80" y="2055" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#333333">Formulário de atendimento</text>
+<text x="80" y="2084" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Nome completo</text>
+<rect x="80" y="2092" width="254" height="32" rx="5" fill="#ffffff" stroke="#cccccc" />
+<text x="355" y="2084" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">E-mail institucional</text>
+<rect x="355" y="2092" width="254" height="32" rx="5" fill="#ffffff" stroke="#cccccc" />
+<text x="80" y="2147" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Telefone / WhatsApp</text>
+<rect x="80" y="2155" width="254" height="32" rx="5" fill="#ffffff" stroke="#cccccc" />
+<text x="355" y="2147" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Assunto</text>
+<rect x="355" y="2155" width="254" height="32" rx="5" fill="#ffffff" stroke="#cccccc" />
+<text x="80" y="2210" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Mensagem</text>
+<rect x="80" y="2220" width="530" height="65" rx="6" fill="#ffffff" stroke="#cccccc" />
+<rect x="80" y="2297" width="15" height="15" rx="2" fill="#ffffff" stroke="#bcbcbc" />
+<text x="105" y="2310" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#333333">Aceite de privacidade</text>
+<rect x="80" y="2323" width="100" height="30" rx="5" fill="#bcbcbc" stroke="none" />
+<text x="99" y="2344" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#333333">Enviar</text>
+<rect x="665" y="2025" width="477" height="340" rx="12" fill="#ffffff" stroke="#cccccc" />
+<text x="686" y="2055" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#333333">Nossa localização</text>
+<rect x="686.0" y="2076.27" width="175.78" height="7.31" rx="2" fill="#b4b4b4" /><rect x="686.0" y="2103.27" width="191.76" height="7.31" rx="2" fill="#b4b4b4" /><rect x="686.0" y="2130.27" width="183.76999999999998" height="7.31" rx="2" fill="#b4b4b4" /><rect x="686" y="2160" width="435" height="182" rx="8" fill="#f2f2f2" stroke="#cccccc" />
+<text x="838" y="2255" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#333333">Mapa</text>
+</g>
+<g id="rodape">
+<rect x="0" y="2390" width="1200" height="110" rx="0" fill="#e0e0e0" stroke="none" />
+<text x="62" y="2430" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#333333">TechNova Solutions</text>
+<rect x="62.0" y="2449.65" width="197.39999999999998" height="6.45" rx="2" fill="#b4b4b4" /><text x="430" y="2430" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#333333">Links úteis</text>
+<rect x="430.0" y="2449.65" width="210" height="6.45" rx="2" fill="#b4b4b4" /><text x="850" y="2430" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#333333">Redes sociais</text>
+<rect x="850.0" y="2450.34" width="203.98" height="6.02" rx="2" fill="#b4b4b4" /><text x="1030" y="2486" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#333333">↑ Voltar ao topo</text>
+</g>
+</svg>
